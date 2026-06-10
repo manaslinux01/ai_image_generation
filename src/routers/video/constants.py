@@ -1,0 +1,12 @@
+class ErrorCode:
+    UPLOAD_VIDEO_ERROR = "Error while uploading the video"
+    GET_UPLOAD_VIDEO_LIST_ERROR = "Error while retrieving the video list"
+    VIDEO_NOT_FOUND_ERROR = "Video not found"
+    DELETE_UPLOAD_VIDEO_ERROR = "Error while deleting the video"
+    EDIT_UPLOAD_VIDEO_ERROR = "Error while saving the changes"
+    GET_UPLOAD_VIDEO_ERROR = "Error while retrieving the video"
+    GENERATE_CAPTION_ERROR = "Error while generating caption"
+    FACEBOOK_NOT_LINK_ERROR = "Please link your facebook account"
+    INSTAGRAM_NOT_LINK_ERROR = "Please link your instagram account"
+    VIDEO_PUBLISH_ERROR = "Error while publishing the video"
+    FB_VIDEO_PUBLISH_ERROR = "Error while publishing the video in facebook"

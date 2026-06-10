@@ -1,0 +1,8 @@
+
+# To ignore configuration file
+ai_api/src/config.json
+
+# To ignore all Python compiled files
+*.pyc
+
+.vscode/

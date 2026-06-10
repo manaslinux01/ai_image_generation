@@ -1,0 +1,47 @@
+Raver: User Guide
+Project Overview
+Raver is a powerful Marketing AI tool designed for small business owners. It assists in generating engaging text and images for posting on social media, making marketing easier and more efficient.
+Technology Stack
+?Front End: React JS (18.2.0)
+?Back End: Python (Above 3.10) FastAPI (0.111.1)
+?Database: MySQL
+Credentials
+To ensure smooth operation and access to necessary services, the following credentials are required:
+1.Database Connection:
+Dev:
+Host :  raverdev.cct7vwwwdvxn.us-east-1.rds.amazonaws.com
+Username :  devraverrw
+Password :  e5r1faCrTy5r3vj2HTXE
+Database :  devraver
+
+Release:
+Host :  raverrelease.cct7vwwwdvxn.us-east-1.rds.amazonaws.com
+database name:  releaseraver
+Username :  releaseraverrw
+Password :  ��Xq41~h^6!Z^D#
+
+
+
+2.Twitter Account:
+
+Mail : dev+mj@raver.ai
+Password : Raver@2023
+
+
+
+
+
+3.Discord Account:
+
+Mail : dev+mj@raver.ai
+Password:Mooka@02086454
+
+4.OpenAI Account:
+
+Mail: dev@raver.ai
+Password: m,V{ajr=QkT;wPW9AQdJ
+
+5.Mail sending:
+
+Mail: hello@raver.ai
+Password: Raver@2023

@@ -1,0 +1,13 @@
+class ErrorCode:
+    INVALID_TOKEN = "Invalid or expired social media token and keys"
+    INSTAGRAM_NOT_LINKED = "Please link your instagram account before posting"
+    DATABASE_UPDATE_FAILED = "Failed to update database"
+    ACCESS_TOKEN_ENCRYPTION_ERROR = "Error while encrypting social media keys"
+    ACCESS_TOKEN_DECRYPTION_ERROR = "Error while decrypting social media keys"
+    ACCESS_TOKEN_VALIDATION_ERROR = "Error in validating the access token, Please try unlinking and linking the Instagram."
+    INSTA_LENGTH_EXCEED_ERROR = "Your instagram caption must be lesser than 2200 characters"
+    INSTAGRAM_ERROR = "Error while posting on Instagram"
+    INSTAGRAM_RETRIEVAL_ERROR = "Error while getting instagram details"
+    INSTAGRAM_UNLINK_ERROR = "Error while unlinking instagram"
+    INSTAGRAM_LINK_ERROR = "Error while linking instagram"
+    USER_INSTAGRAM_LIST_ERROR = "Error while retrieving instagram account"
